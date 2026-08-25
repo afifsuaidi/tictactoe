@@ -4,6 +4,121 @@
 
 body {
     font-family: Arial, sans-serif;
+
     margin: 0;
     padding: 40px;
+
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 30px;
+}
+
+
+/* =========================
+   PLAYER SETUP
+========================= */
+
+.setup {
+    display: flex;
+
+    justify-content: center;
+    align-items: end;
+
+    gap: 15px;
+
+    margin-bottom: 25px;
+}
+
+.setup div {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 5px;
+}
+
+.setup input {
+    padding: 8px;
+
+    font-size: 1rem;
+}
+
+
+/* =========================
+   BUTTON
+========================= */
+
+button {
+    padding: 9px 15px;
+
+    font-size: 1rem;
+
+    cursor: pointer;
+}
+
+
+/* =========================
+   GAME INFO
+========================= */
+
+.game-info {
+    min-height: 60px;
+}
+
+#turn-display {
+    font-size: 1.2rem;
+
+    font-weight: bold;
+}
+
+#result-display {
+    font-size: 1.3rem;
+
+    font-weight: bold;
+}
+
+
+/* =========================
+   GAMEBOARD
+========================= */
+
+.gameboard {
+    width: 300px;
+    height: 300px;
+
+    margin: 20px auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+}
+
+
+/* =========================
+   CELL
+========================= */
+
+.cell {
+    border: 1px solid black;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 3rem;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+
+/* =========================
+   RESTART
+========================= */
+
+#restart-button {
+    margin-top: 20px;
 }
